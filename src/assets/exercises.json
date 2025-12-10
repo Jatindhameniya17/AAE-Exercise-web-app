@@ -1,0 +1,50 @@
+[
+  {
+    "id": "0001",
+    "name": "Push Up",
+    "bodyPart": "chest",
+    "equipment": "body weight",
+    "gifUrl": "https://wger.de/media/exercise-images/1/Push-up-1.gif",
+    "target": "pectorals"
+  },
+  {
+    "id": "0002",
+    "name": "Squat",
+    "bodyPart": "upper legs",
+    "equipment": "body weight",
+    "gifUrl": "https://wger.de/media/exercise-images/2/Squat-2.gif",
+    "target": "quadriceps"
+  },
+  {
+    "id": "0003",
+    "name": "Plank",
+    "bodyPart": "waist",
+    "equipment": "body weight",
+    "gifUrl": "https://wger.de/media/exercise-images/3/Plank-3.gif",
+    "target": "abs"
+  },
+  {
+    "id": "0004",
+    "name": "Jumping Jack",
+    "bodyPart": "cardio",
+    "equipment": "body weight",
+    "gifUrl": "https://wger.de/media/exercise-images/4/Jumping-jack-4.gif",
+    "target": "cardiovascular system"
+  },
+  {
+    "id": "0005",
+    "name": "Bicep Curl",
+    "bodyPart": "upper arms",
+    "equipment": "dumbbell",
+    "gifUrl": "https://wger.de/media/exercise-images/5/Biceps-curl-5.gif",
+    "target": "biceps"
+  },
+  {
+    "id": "0006",
+    "name": "Shoulder Press",
+    "bodyPart": "shoulders",
+    "equipment": "dumbbell",
+    "gifUrl": "https://wger.de/media/exercise-images/6/Shoulder-press-6.gif",
+    "target": "deltoids"
+  }
+]
